@@ -22,7 +22,7 @@ def _(mo, textwrap):
                     # Mehdi Rouan-Serik
                     **Enseignant-Chercheur Contractuel · Optimisation Combinatoire, Recherche Opérationnelle & IA**
 
-                    BO-A-RC 15, INSA Rouen Normandie, Saint-Étienne-du-Rouvray 76800, France · Né le 06 Octobre 1986
+                    INSA Rouen Normandie, Saint-Étienne-du-Rouvray 76800, France
                     """
                 ).strip()
             ),
@@ -31,7 +31,7 @@ def _(mo, textwrap):
                     """
                     **Contact**
                     - **Email :** [mehdi.rouan-serik@insa-rouen.fr](mailto:mehdi.rouan-serik@insa-rouen.fr)
-                    - **Téléphone :** +33 759 012 421 / +33 02 32 95 98 56
+                    - **Téléphone :** +33 02 32 95 98 56
                     - **LinkedIn :** [linkedin.com/in/mehdi-rouan-serik-99772763](https://www.linkedin.com/in/mehdi-rouan-serik-99772763/)
                     """
                 ).strip()
